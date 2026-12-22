@@ -246,7 +246,7 @@ collections:
     output: true
     permalink: /:collection/:path/
 
-   projects:
+  projects:
     output: true
     permalink: /:collection/:path/
 
