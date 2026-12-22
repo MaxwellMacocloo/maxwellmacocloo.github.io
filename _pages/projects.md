@@ -16,4 +16,4 @@ author_profile: true
 
 ### StatML Lab
 An interactive Streamlit app for exploring statistical and machine learning methods.
-[Live app](https://your-app-name.streamlit.app) | [GitHub repo](https://github.com/MaxwellMacocloo/YOUR-STATML-REPO)
+[Live app](https://maxwellmacocloo-interactive-statistics-ml-workbench.streamlit.app/) | [GitHub repo](https://github.com/MaxwellMacocloo/YOUR-STATML-REPO)
