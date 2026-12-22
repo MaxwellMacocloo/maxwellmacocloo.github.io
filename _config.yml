@@ -245,7 +245,7 @@ collections:
   posts:
     output: true
     permalink: /:collection/:path/
-   projects:
+  projects:
     output: true
     permalink: /:collection/:path/
 
@@ -305,7 +305,7 @@ defaults:
       layout: talk
       author_profile: true
       share: true
- # _projects
+  # _projects
   - scope:
       path: ""
       type: projects
